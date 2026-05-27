@@ -1,0 +1,56 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #1C1C1C;
+}
+header{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 10px; 
+  
+}
+form{
+    display: flex;
+    gap: 20px;
+}
+input{
+    height: 42px;
+    width: 51px;
+}
+select{
+    width: 312px;
+    height: 42px;
+}
+button{
+    width: 132px;
+    height: 42px;
+    background-color: #3D4B60;
+    color: white;
+}
+#color-container{
+    display: flex;
+    width: 550px;
+    height: 550px;
+    justify-self: center;
+}
+.children{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.box{
+    flex: 1;
+}
+
+.children p {
+    text-align: center;
+    font-size: 12px;
+    margin: 5px 0;
+    background-color: whitesmoke;
+    margin-top: 0;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
